@@ -1,8 +1,8 @@
 class PurgeMac < Formula
   desc "Reversible Mac cleaner with previews and undo"
   homepage "https://github.com/AbrahamChalita/purge"
-  url "https://github.com/AbrahamChalita/purge/releases/download/v0.1.0/purge-mac-0.1.0-macos-arm64.tar.gz"
-  sha256 "fcc592127e8326db7be61c692ab087836ba904887ff5ad73f69d36325ad19cd0"
+  url "https://github.com/AbrahamChalita/purge/releases/download/v0.1.1/purge-mac-0.1.1-macos-arm64.tar.gz"
+  sha256 "45d84efd1ef1ad623dabbd92b04b7344a4a61199b632bf4eb760bf26ca3035b6"
   license "MIT"
 
   depends_on arch: :arm64
